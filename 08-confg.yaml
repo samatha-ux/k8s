@@ -1,0 +1,9 @@
+appVersion: v1
+kind: configmap
+metadata:
+ name: conf-info
+data:
+ course: k8s
+ trainer: sivakumar
+ durtion: 15hrs
+ is_live: "yes"
